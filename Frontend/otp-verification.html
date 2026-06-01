@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OTP Verification | E-Voting System</title>
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/common.css">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/otp.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="otp-container">
+
+    <div class="otp-card">
+
+        <div class="icon-box">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+        </div>
+
+        <h1>OTP Verification</h1>
+
+        <p class="subtitle">
+            We have sent a 6-digit verification code to your registered mobile number.
+        </p>
+
+        <!-- OTP Inputs -->
+
+        <div class="otp-inputs">
+
+            <input type="text" maxlength="1" class="otp-input">
+            <input type="text" maxlength="1" class="otp-input">
+            <input type="text" maxlength="1" class="otp-input">
+            <input type="text" maxlength="1" class="otp-input">
+            <input type="text" maxlength="1" class="otp-input">
+            <input type="text" maxlength="1" class="otp-input">
+
+        </div>
+
+        <!-- Success/Error Message -->
+
+        <div id="otpMessage" class="otp-message"></div>
+
+        <!-- Timer -->
+
+        <div class="timer-section">
+
+            <div class="timer-box">
+
+                <i class="fa-regular fa-clock"></i>
+
+                <span id="timer">01:00</span>
+
+            </div>
+
+            <button
+                id="resendBtn"
+                class="resend-btn"
+                disabled>
+
+                Resend OTP
+
+            </button>
+
+        </div>
+
+        <!-- Verify Button -->
+
+        <button
+            id="verifyBtn"
+            class="verify-btn">
+
+            Verify OTP
+
+        </button>
+
+        <!-- Security Information -->
+
+        <div class="security-info">
+
+            <h3>
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                Security Information
+
+            </h3>
+
+            <div class="security-item">
+
+                <i class="fa-solid fa-clock"></i>
+
+                OTP expires in 60 seconds
+
+            </div>
+
+            <div class="security-item">
+
+                <i class="fa-solid fa-lock"></i>
+
+                End-to-End Protected Verification
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="assets/js/otp.js"></script>
+
+</body>
+</html>

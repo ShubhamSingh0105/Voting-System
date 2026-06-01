@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Election Results | E-Voting System</title>
+
+    <link rel="stylesheet"
+        href="assets/css/variables.css">
+
+    <link rel="stylesheet"
+        href="assets/css/common.css">
+
+    <link rel="stylesheet"
+        href="assets/css/navbar.css">
+
+    <link rel="stylesheet"
+        href="assets/css/results.css">
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- TOPBAR -->
+
+    <!-- RESULTS HEADER -->
+
+<header class="results-topbar">
+
+    <div class="results-header-left">
+
+        <a href="dashboard.html"
+           class="results-dashboard-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Dashboard
+
+        </a>
+
+        <div class="results-title">
+
+            <h2>Election Results</h2>
+
+        </div>
+
+    </div>
+
+    <div class="results-header-right">
+
+        <button
+            id="exportBtn"
+            class="export-btn">
+
+            <i class="fa-solid fa-download"></i>
+
+            Export Report
+
+        </button>
+
+    </div>
+
+</header>
+
+    <!-- MAIN -->
+
+    <main class="container">
+
+        <!-- HERO -->
+
+        <section class="hero-card">
+
+            <div>
+
+                <h1>
+                    Election 2026 Results Dashboard
+                </h1>
+
+                <p>
+                    Live election analytics and voting statistics.
+                </p>
+
+                <div class="status-badge">
+
+                    <span class="pulse"></span>
+
+                    Election Active
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- STATS -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <h2 id="totalVotes">0</h2>
+
+                <p>Total Votes</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2 id="turnout">78%</h2>
+
+                <p>Turnout</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2 id="integrity">100%</h2>
+
+                <p>Integrity Score</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2 id="activeNodes">64</h2>
+
+                <p>Audit Nodes</p>
+
+            </div>
+
+        </section>
+
+        <!-- CHARTS -->
+
+        <section class="charts-grid">
+
+            <div class="chart-card">
+
+                <h2>Vote Distribution</h2>
+
+                <div class="chart-container">
+
+                    <canvas id="barChart"></canvas>
+
+                </div>
+
+            </div>
+
+            <div class="chart-card">
+
+                <h2>Candidate Share</h2>
+
+                <div class="chart-container">
+
+                    <canvas id="doughnutChart"></canvas>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RANKING -->
+
+        <section class="ranking-card">
+
+            <h2>Candidate Rankings</h2>
+
+            <!-- Candidate A -->
+
+            <div class="candidate-row">
+
+                <div class="candidate-header">
+
+                    <div>
+
+                        <h4>BJP Candidate </h4>
+
+                        <small>Bharatiya Janata Party (BJP)</small>
+
+                    </div>
+
+                    <span id="bjpPercent">0%</span>
+
+                </div>
+
+                <div class="progress-container">
+
+                    <div
+                        id="bjpBar"
+                        class="progress-fill fill-a">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Candidate B -->
+
+            <div class="candidate-row">
+
+                <div class="candidate-header">
+
+                    <div>
+
+                        <h4>Congress Candidate</h4>
+
+                        <small>Indian National Congress</small>
+
+                    </div>
+
+                    <span id="congressPercent">0%</span>
+
+
+                </div>
+
+                <div class="progress-container">
+
+                    <div
+                        id="congressBar"
+                        class="progress-fill fill-b">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Candidate C -->
+
+            <div class="candidate-row">
+
+                <div class="candidate-header">
+
+                    <div>
+
+                        <h4>TMC Candidate</h4>
+
+                        <small>All India Trinamool Congress</small>
+
+                    </div>
+
+                    <span id="tmcPercent">0%</span>
+
+                </div>
+
+                <div class="progress-container">
+
+                    <div
+                        id="tmcBar"
+                        class="progress-fill fill-c">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="assets/js/results.js"></script>
+
+</body>
+
+</html>

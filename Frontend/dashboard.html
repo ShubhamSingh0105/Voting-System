@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | E-Voting System</title>
+
+    <link rel="stylesheet"
+        href="assets/css/variables.css">
+
+    <link rel="stylesheet"
+        href="assets/css/common.css">
+
+    <link rel="stylesheet"
+        href="assets/css/navbar.css">
+
+    <link rel="stylesheet"
+        href="assets/css/dashboard.css">
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- TOPBAR -->
+
+    <header class="topbar">
+
+    <div class="brand">
+
+        <i class="fa-solid fa-square-check"></i>
+
+        <h2>E‑Voting System</h2>
+
+    </div>
+
+    <div class="profile-mini">
+
+        <div class="profile-avatar" id="profileAvatar">
+        </div>
+
+        <div>
+
+            <h4 id="profileName"></h4>
+
+            <span>Verified Voter</span>
+        </div>
+            <button
+                id="logoutBtn"
+                class="logout-btn">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+    <!-- DASHBOARD -->
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <ul>
+
+                <li class="active">
+
+                    <a href="dashboard.html">
+
+                        <i class="fa-solid fa-house"></i>
+
+                        Dashboard
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#votingPanel">
+
+                        <i class="fa-solid fa-check-to-slot"></i>
+
+                        Voting Panel
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="results.html">
+
+                        <i class="fa-solid fa-chart-column"></i>
+
+                        Results
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="audit.html">
+
+                        <i class="fa-solid fa-link"></i>
+
+                        Audit Trail
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </aside>
+
+        <!-- MAIN -->
+
+        <main class="main-content">
+
+            <!-- HERO CARD -->
+
+            <section class="welcome-card">
+
+                <div>
+
+                    <h1>Election 2026</h1>
+
+                    <p>
+                        Cast your vote securely.
+                        Every verified voter can vote only once.
+                    </p>
+
+                </div>
+
+                <div class="election-badge">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                </div>
+
+            </section>
+
+            <!-- STATS -->
+
+            <section class="stats-grid">
+
+                <div class="stat-card">
+
+                    <h2 id="registeredVoters">0</h2>
+
+                    <p>Registered Voters</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h2 id="turnoutRate">0%</h2>
+
+                    <p>Turnout</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h2 id="totalVotesCast">0</h2>
+
+                    <p>Integrity</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h2 id="electionStatus">Active</h2>
+
+                    <p>Election Status</p>
+
+                </div>
+
+            </section>
+
+            <!-- PROFILE -->
+
+            <section class="profile-card">
+
+                <h2>Voter Profile</h2>
+
+                <div class="profile-grid">
+
+                    <div>
+
+                        <strong>Name:</strong>
+                        <span id="voterFullName"></span>
+
+                    </div>
+
+                    <div>
+
+                        <strong>Voter ID:</strong>
+                        <span id="voterIdText"></span>
+
+                    </div>
+
+                    <div>
+
+                        <strong>Status:</strong>
+                        Verified
+
+                    </div>
+
+                    <div>
+
+                        <strong>Region:</strong>
+                        <span id="voterRegion">
+                            India
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+    <!-- CANDIDATES -->
+
+    <!-- CANDIDATES -->
+
+<section id="votingPanel" class="candidate-section">
+
+    <h2>Select Your Candidate</h2>
+
+    <div class="candidate-grid">
+
+        <!-- BJP -->
+
+        <div class="candidate-card glass-card">
+
+            <div class="party-logo">
+
+                <img
+                src="assets/images/bjp-logo.png"
+                alt="BJP Logo">
+
+            </div>
+
+            <h3>Candidate A</h3>
+
+            <p class="party-name">
+
+                Bharatiya Janata Party (BJP)
+
+            </p>
+
+            <p class="candidate-desc">
+
+                Development • Infrastructure • Digital India
+
+            </p>
+
+            <button
+            class="vote-btn"
+            data-candidate="1">
+
+                Vote BJP
+
+            </button>
+
+        </div>
+
+        <!-- CONGRESS -->
+
+        <div class="candidate-card glass-card">
+
+            <div class="party-logo">
+
+                <img
+                src="assets/images/congress-logo.png"
+                alt="Congress Logo">
+
+            </div>
+
+            <h3>Candidate B</h3>
+
+            <p class="party-name">
+
+                Indian National Congress
+
+            </p>
+
+            <p class="candidate-desc">
+
+                Education • Welfare • Social Development
+
+            </p>
+
+            <button
+            class="vote-btn"
+            data-candidate="2">
+
+                Vote Congress
+
+            </button>
+
+        </div>
+
+        <!-- TMC -->
+
+        <div class="candidate-card glass-card">
+
+            <div class="party-logo">
+
+                <img
+                src="assets/images/tmc-logo.png"
+                alt="TMC Logo">
+
+            </div>
+
+            <h3>Candidate C</h3>
+
+            <p class="party-name">
+
+                All India Trinamool Congress (TMC)
+
+            </p>
+
+            <p class="candidate-desc">
+
+                Regional Growth • Public Welfare • Inclusion
+
+            </p>
+
+            <button
+            class="vote-btn"
+            data-candidate="3">
+
+                Vote TMC
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+        </main>
+
+    </div>
+
+    <!-- CONFIRM MODAL -->
+
+    <div
+        id="voteModal"
+        class="modal">
+
+        <div class="modal-content">
+
+            <div class="modal-icon">
+
+                <i class="fa-solid fa-check"></i>
+
+            </div>
+
+            <h2>Confirm Vote</h2>
+
+            <p>
+
+                Once submitted,
+                your vote cannot be changed.
+
+            </p>
+
+            <div class="modal-buttons">
+
+                <button
+                    id="cancelVote"
+                    class="cancel-btn">
+
+                    Cancel
+
+                </button>
+
+                <button
+                    id="confirmVote"
+                    class="confirm-btn">
+
+                    Confirm Vote
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SUCCESS MODAL -->
+
+    <div
+        id="successModal"
+        class="modal">
+
+        <div class="modal-content">
+
+            <div class="success-icon">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+            </div>
+
+            <h2>Vote Successfully Recorded</h2>
+
+            <p>
+
+                Your vote has been securely stored
+                in the election ledger.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <script
+        src="assets/js/dashboard.js">
+
+    </script>
+
+</body>
+
+</html>

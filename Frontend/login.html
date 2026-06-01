@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Secure Login | E-Voting System</title>
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/common.css">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/login.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="login-container">
+
+    <!-- Left Panel -->
+    <div class="left-panel">
+
+        <div class="brand">
+            <i class="fa-solid fa-check-to-slot"></i>
+            <h2>E-Voting System</h2>
+        </div>
+
+        <div class="illustration">
+            <div class="shield">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+        </div>
+
+        <h1>Secure Digital Democracy</h1>
+
+        <p>
+            Login securely using your voter credentials and continue
+            with OTP verification for enhanced protection.
+        </p>
+
+        <div class="features">
+
+            <div class="feature">
+                <i class="fa-solid fa-lock"></i>
+                <span>Secure Authentication</span>
+            </div>
+
+            <div class="feature">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <span>OTP Verification</span>
+            </div>
+
+            <div class="feature">
+                <i class="fa-solid fa-shield"></i>
+                <span>Fraud Prevention</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Right Panel -->
+    <div class="right-panel">
+
+        <form id="loginForm" class="login-card">
+
+            <h2>Voter Login</h2>
+
+            <p class="subtitle">
+                Enter your credentials to continue
+            </p>
+
+            <div class="input-group">
+
+                <label>Voter ID</label>
+
+                <div class="input-box">
+                    <i class="fa-solid fa-id-card"></i>
+                    <input
+                        type="text"
+                        id="voterId"
+                        placeholder="Enter Voter ID"
+                        required
+                    >
+                </div>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Password</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter Password"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        id="togglePassword"
+                        class="toggle-btn"
+                    >
+                        <i class="fa-solid fa-eye"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="login-note">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                First-time voters must complete
+                the eligibility check from the
+                Cast Vote option on the home page.
+
+            </div>
+
+            <div class="password-strength">
+
+                <div class="strength-bar">
+                    <span id="strengthFill"></span>
+                </div>
+
+                <small id="strengthText">
+                    Password Strength
+                </small>
+
+            </div>
+
+            <div class="options">
+
+                <label>
+                    <input type="checkbox">
+                    Remember Me
+                </label>
+
+                <a href="#" id="forgotPasswordBtn">
+                Forgot Password?
+                </a>
+
+            </div>
+
+            <button type="submit" class="login-btn">
+
+                <span id="btnText">
+                    Login Securely
+                </span>
+
+                <span id="loader" class="loader"></span>
+
+            </button>
+
+            <div class="security-status">
+
+                <h4>System Status</h4>
+
+                <p>
+                    <span class="online"></span>
+                    Authentication Server Online
+                </p>
+
+                <p>
+                    <span class="online"></span>
+                    OTP Gateway Active
+                </p>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- FORGOT PASSWORD MODAL -->
+
+<div id="forgotPasswordModal" class="modal">
+
+    <div class="modal-content">
+
+        <div class="modal-icon">
+
+            <i class="fa-solid fa-key"></i>
+
+        </div>
+
+        <h2>Reset Password</h2>
+
+        <p>
+            Enter your Voter ID to receive an OTP.
+        </p>
+
+        <div class="input-group">
+
+            <input
+                type="text"
+                id="resetVoterId"
+                placeholder="Enter Voter ID">
+
+        </div>
+
+        <button
+            id="sendOtpBtn"
+            class="confirm-btn">
+
+            Send OTP
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="assets/js/login.js"></script>
+
+</body>
+</html>

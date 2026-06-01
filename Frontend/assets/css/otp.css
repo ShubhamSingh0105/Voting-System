@@ -1,0 +1,322 @@
+/* =========================
+   OTP PAGE
+========================= */
+
+.otp-container{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px 20px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.otp-card{
+
+    width:100%;
+    max-width:700px;
+
+    background:white;
+
+    border-radius:35px;
+
+    padding:50px;
+
+    box-shadow:var(--shadow);
+
+    border-top:6px solid var(--saffron);
+
+    text-align:center;
+}
+
+/* =========================
+   ICON
+========================= */
+
+.icon-box{
+
+    width:120px;
+    height:120px;
+
+    margin:auto;
+    margin-bottom:25px;
+
+    border-radius:50%;
+
+    background:white;
+
+    box-shadow:var(--shadow);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.icon-box i{
+
+    font-size:3rem;
+
+    color:var(--saffron);
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.otp-card h1{
+
+    font-size:3rem;
+
+    color:var(--navy);
+
+    margin-bottom:15px;
+}
+
+.subtitle{
+
+    color:var(--text-light);
+
+    font-size:1.1rem;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+}
+
+/* =========================
+   OTP BOXES
+========================= */
+
+.otp-inputs{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-bottom:20px;
+}
+
+.otp-input{
+
+    width:65px;
+    height:65px;
+
+    border:2px solid #dbe3ee;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    font-size:1.5rem;
+
+    font-weight:700;
+
+    transition:.3s;
+}
+
+.otp-input:focus{
+
+    outline:none;
+
+    border-color:var(--saffron);
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 0 0 4px rgba(255,153,51,.15);
+}
+
+/* =========================
+   MESSAGE
+========================= */
+
+.otp-message{
+
+    min-height:35px;
+
+    font-weight:600;
+
+    margin-bottom:15px;
+}
+
+.success{
+
+    color:#16a34a;
+}
+
+.error{
+
+    color:#dc2626;
+}
+
+/* =========================
+   TIMER
+========================= */
+
+.timer-section{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:30px;
+
+    margin-bottom:25px;
+}
+
+.timer-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:var(--navy);
+
+    font-size:1.2rem;
+
+    font-weight:600;
+}
+
+.resend-btn{
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:12px;
+
+    background:#e2e8f0;
+
+    color:#64748b;
+
+    cursor:not-allowed;
+
+    font-weight:600;
+}
+
+.resend-btn.active{
+
+    background:var(--gradient);
+
+    color:white;
+
+    cursor:pointer;
+}
+
+/* =========================
+   VERIFY BUTTON
+========================= */
+
+.verify-btn{
+
+    width:100%;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:var(--gradient);
+
+    color:white;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.verify-btn:hover{
+
+    transform:translateY(-3px);
+}
+
+/* =========================
+   SECURITY INFO
+========================= */
+
+.security-info{
+
+    margin-top:30px;
+
+    padding-top:25px;
+
+    border-top:1px solid #e2e8f0;
+}
+
+.security-info h3{
+
+    color:var(--navy);
+
+    margin-bottom:15px;
+}
+
+.security-item{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-bottom:10px;
+}
+
+.security-item i{
+
+    color:var(--saffron);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:700px){
+
+.otp-card{
+
+    padding:35px 25px;
+}
+
+.otp-inputs{
+
+    gap:8px;
+}
+
+.otp-input{
+
+    width:50px;
+    height:50px;
+}
+
+.otp-card h1{
+
+    font-size:2.2rem;
+}
+
+.timer-section{
+
+    flex-direction:column;
+}
+
+}

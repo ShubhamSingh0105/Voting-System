@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audit Trail | E-Voting System</title>
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/common.css">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/audit.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<header class="audit-topbar">
+
+    <div class="topbar-left">
+
+        <a
+            href="dashboard.html"
+            class="dashboard-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Dashboard
+
+        </a>
+
+        <h1>
+
+            Blockchain Audit Trail
+
+        </h1>
+
+    </div>
+
+    <button
+        id="exportBtn"
+        class="export-btn">
+
+        <i class="fa-solid fa-download"></i>
+
+        Export Logs
+
+    </button>
+
+</header>
+
+<main class="container">
+
+    <!-- Hero Section -->
+
+    <section class="hero-card">
+
+        <h1>Election Audit Chain</h1>
+
+        <p>
+            Every vote transaction is securely linked and tracked
+            through a blockchain-inspired audit mechanism.
+        </p>
+
+        <div class="health-status">
+
+            <span class="indicator"></span>
+
+            Chain Status:
+            <strong>Healthy</strong>
+
+        </div>
+
+    </section>
+
+    <!-- Security Cards -->
+
+    <section class="stats-grid">
+
+        <div class="stat-card">
+            <h2>10,000+</h2>
+            <p>Audit Records</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>100%</h2>
+            <p>Integrity Score</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="nodeCount">64</h2>
+            <p>Network Nodes</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>0</h2>
+            <p>Tampering Events</p>
+        </div>
+
+    </section>
+
+    <!-- Audit Timeline -->
+
+    <section class="audit-section">
+
+        <h2>Blockchain Ledger</h2>
+        <div
+            id="auditContainer"
+            class="timeline">
+
+        </div>
+        <!-- <div class="timeline">
+
+            <div class="block">
+
+                <div class="block-header">
+                    Block #001
+                </div>
+
+                <div class="block-body">
+
+                    <p><strong>Vote ID:</strong> VT001</p>
+
+                    <p><strong>Timestamp:</strong> 30 May 2026 | 10:00 AM</p>
+
+                    <p><strong>Voter Hash:</strong> 0xA8F2D9B1</p>
+
+                    <p><strong>Previous Hash:</strong> 0000000000</p>
+
+                    <p><strong>Current Hash:</strong> 0x6E91A2FF</p>
+
+                </div>
+
+            </div>
+
+            <div class="chain-line"></div>
+
+            <div class="block">
+
+                <div class="block-header">
+                    Block #002
+                </div>
+
+                <div class="block-body">
+
+                    <p><strong>Vote ID:</strong> VT002</p>
+
+                    <p><strong>Timestamp:</strong> 30 May 2026 | 10:05 AM</p>
+
+                    <p><strong>Voter Hash:</strong> 0xB7E1C4A8</p>
+
+                    <p><strong>Previous Hash:</strong> 0x6E91A2FF</p>
+
+                    <p><strong>Current Hash:</strong> 0xA4D7EF20</p>
+
+                </div>
+
+            </div>
+
+            <div class="chain-line"></div>
+
+            <div class="block">
+
+                <div class="block-header">
+                    Block #003
+                </div>
+
+                <div class="block-body">
+
+                    <p><strong>Vote ID:</strong> VT003</p>
+
+                    <p><strong>Timestamp:</strong> 30 May 2026 | 10:12 AM</p>
+
+                    <p><strong>Voter Hash:</strong> 0xC4A8E7D3</p>
+
+                    <p><strong>Previous Hash:</strong> 0xA4D7EF20</p>
+
+                    <p><strong>Current Hash:</strong> 0xF9C81BE7</p>
+
+                </div>
+
+            </div>
+
+        </div> -->
+
+    </section>
+
+    <!-- Integrity Monitor -->
+
+    <section class="monitor-card">
+
+        <h2>Integrity Monitor</h2>
+
+        <div class="monitor-grid">
+
+            <div class="monitor-item">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h4>Hash Validation</h4>
+                <span class="success">Verified</span>
+            </div>
+
+            <div class="monitor-item">
+                <i class="fa-solid fa-lock"></i>
+                <h4>Vote Encryption</h4>
+                <span class="success">Protected</span>
+            </div>
+
+            <div class="monitor-item">
+                <i class="fa-solid fa-network-wired"></i>
+                <h4>Node Consensus</h4>
+                <span class="success">Stable</span>
+            </div>
+
+            <div class="monitor-item">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <h4>Tamper Detection</h4>
+                <span class="success">No Threats</span>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="assets/js/audit.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Voting System | Secure Digital Democracy</title>
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/common.css">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="header">
+        <nav class="navbar container">
+            <div class="logo">
+                <i class="fa-solid fa-check-to-slot"></i>
+                <span>E-Voting</span>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-content">
+
+            <div class="hero-text">
+                <span class="badge">
+                    Secure • Transparent • Reliable
+                </span>
+
+                <h1>
+                    Future of
+                    <span>Digital Voting</span>
+                </h1>
+
+                <p>
+                    A secure and transparent E-Voting platform with OTP verification,
+                    real-time result monitoring, blockchain-inspired audit trails and
+                    enterprise-grade voter authentication.
+                </p>
+
+                <div class="hero-buttons">
+                    <button
+                        id="castVoteBtn"
+                        class="primary-btn">
+
+                        Cast Vote
+
+                    </button>
+
+                    <button id="learnMoreBtn" class="btn btn-secondary">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="status-card">
+                    <h3>System Status</h3>
+
+                    <div class="status-item">
+                        <span>Authentication</span>
+                        <span class="active">Active</span>
+                    </div>
+
+                    <div class="status-item">
+                        <span>OTP Gateway</span>
+                        <span class="active">Online</span>
+                    </div>
+
+                    <div class="status-item">
+                        <span>Audit Chain</span>
+                        <span class="active">Healthy</span>
+                    </div>
+
+                    <div class="status-item">
+                        <span>Vote Integrity</span>
+                        <span class="active">100%</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats">
+        <div class="container stats-grid">
+
+            <div class="stat-card">
+                <h2 class="counter" data-target="120000">0</h2>
+                <p>Registered Voters</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 class="counter" data-target="99">0</h2>
+                <p>System Uptime %</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 class="counter" data-target="100">0</h2>
+                <p>Vote Integrity %</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features section">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Platform Features</h2>
+                <p>
+                    Advanced technology ensuring secure and trustworthy elections.
+                </p>
+            </div>
+
+            <div class="features-grid">
+
+                <div class="feature-card">
+                    <i class="fa-solid fa-lock"></i>
+                    <h3>Secure Login</h3>
+                    <p>Protected voter authentication and secure access control.</p>
+                </div>
+
+                <div class="feature-card">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <h3>OTP Verification</h3>
+                    <p>Two-factor verification for enhanced voter security.</p>
+                </div>
+
+                <div class="feature-card">
+                    <i class="fa-solid fa-chart-column"></i>
+                    <h3>Live Results</h3>
+                    <p>Real-time result dashboard with analytics and insights.</p>
+                </div>
+
+                <div class="feature-card">
+                    <i class="fa-solid fa-file-shield"></i>
+                    <h3>Audit Tracking</h3>
+                    <p>Transparent audit logs ensuring accountability.</p>
+                </div>
+
+                <div class="feature-card">
+                    <i class="fa-solid fa-link"></i>
+                    <h3>Blockchain Trail</h3>
+                    <p>Tamper-resistant blockchain-inspired record structure.</p>
+                </div>
+
+                <div class="feature-card">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h3>Fraud Prevention</h3>
+                    <p>Strong verification preventing duplicate voting.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="process section">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>How It Works</h2>
+            </div>
+
+            <div class="process-grid">
+
+                <div class="step">
+                    <span>1</span>
+                    <h4>Login</h4>
+                </div>
+
+                <div class="step">
+                    <span>2</span>
+                    <h4>OTP Verify</h4>
+                </div>
+
+                <div class="step">
+                    <span>3</span>
+                    <h4>Cast Vote</h4>
+                </div>
+
+                <div class="step">
+                    <span>4</span>
+                    <h4>Audit Record</h4>
+                </div>
+
+                <div class="step">
+                    <span>5</span>
+                    <h4>Live Results</h4>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+
+            <h2>Ready to Participate?</h2>
+
+            <p>
+                Experience secure digital democracy powered by modern technology.
+            </p>
+
+            <a href="login.html" class="btn primary-btn">
+                Get Started
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>
+                © 2026 E-Voting System. Secure Digital Democracy.
+            </p>
+        </div>
+    </footer>
+
+    <!-- LEARN MORE MODAL -->
+
+    <div id="learnMoreModal" class="info-modal">
+
+        <div class="info-content">
+
+            <span id="closeInfo">&times;</span>
+
+            <h2>About E‑Voting System</h2>
+
+            <p>
+                This secure E‑Voting platform enables citizens
+                to cast votes digitally with OTP verification,
+                encrypted authentication, real‑time monitoring,
+                and transparent audit tracking.
+            </p>
+
+            <div class="info-features">
+
+                <div>
+                    ✅ OTP Authentication
+                </div>
+
+                <div>
+                    ✅ One Person One Vote
+                </div>
+
+                <div>
+                    ✅ Real-Time Results
+                </div>
+
+                <div>
+                    ✅ Audit Trail Tracking
+                </div>
+
+                <div>
+                    ✅ Election Integrity
+                </div>
+
+                <div>
+                    ✅ Secure Vote Storage
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ELIGIBILITY CHECK MODAL -->
+
+<div
+    id="eligibilityModal"
+    class="info-modal">
+
+    <div class="info-content">
+
+        <span
+            id="closeEligibility">
+
+            &times;
+
+        </span>
+
+        <h2>
+
+            Vote Eligibility Check
+
+        </h2>
+
+        <!-- <p>
+
+            Enter your Voter ID to verify
+            whether you are eligible to vote.
+
+        </p> -->
+        <p>
+            Check your voting eligibility before
+            proceeding to the secure voter login portal.
+        </p>
+
+        <input
+            type="text"
+            id="voterEligibilityId"
+            placeholder="Enter Voter ID">
+
+        <button
+            id="verifyEligibilityBtn"
+            class="primary-btn eligibility-btn">
+
+            Verify Eligibility
+
+        </button>
+
+        <div
+            id="eligibilityMessage">
+
+        </div>
+
+    </div>
+
+</div>
+
+    <script src="assets/js/main.js"></script>
+
+    
+</body>
+</html>

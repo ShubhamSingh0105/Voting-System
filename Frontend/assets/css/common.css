@@ -1,0 +1,159 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    overflow-x:hidden;
+    position:relative;
+}
+
+/* Background Shapes */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:700px;
+    height:700px;
+
+    border-radius:50%;
+
+    background:
+    rgba(255,153,51,.08);
+
+    top:-350px;
+    left:-250px;
+
+    z-index:-1;
+}
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    width:700px;
+    height:700px;
+
+    border-radius:50%;
+
+    background:
+    rgba(19,136,8,.08);
+
+    bottom:-350px;
+    right:-250px;
+
+    z-index:-1;
+}
+
+.container{
+    width:min(1200px,90%);
+    margin:auto;
+}
+
+/* Card */
+
+.card{
+
+    background:white;
+
+    border-radius:var(--radius-md);
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:var(--shadow-hover);
+}
+
+/* Buttons */
+
+.btn{
+
+    border:none;
+
+    cursor:pointer;
+
+    text-decoration:none;
+
+    padding:15px 30px;
+
+    border-radius:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.btn-primary{
+
+    background:var(--gradient);
+
+    color:white;
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-3px);
+}
+
+.btn-secondary{
+
+    background:white;
+
+    color:var(--navy);
+
+    box-shadow:var(--shadow);
+}
+
+/* Section */
+
+.section{
+
+    padding:100px 0;
+}
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+}
+
+.section-title h2{
+
+    font-size:2.5rem;
+
+    color:var(--navy);
+
+    margin-bottom:15px;
+}
+
+.section-title p{
+
+    color:var(--text-light);
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    padding:0;
+    font-family:'Poppins',sans-serif;
+}
